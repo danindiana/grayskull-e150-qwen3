@@ -1,0 +1,19 @@
+# Pre-tilized Tenstorrent DRAM weight caches (large local binary caches)
+.tt_weight_cache*/
+deepseek-r1-7b/.tt_weight_cache*/
+
+# Python & pytest artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+
+# Local runtime PIDs, logs, and temporary files
+*.pid
+*.log
+*.tmp
+generated/
+tt_metal_cache/
